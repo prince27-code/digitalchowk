@@ -1,0 +1,8 @@
+{
+  "name": "Remix Digital Labour Chowk",
+  "description": "Digitizing the local daily-wage labour market at Dhamanker Naka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
